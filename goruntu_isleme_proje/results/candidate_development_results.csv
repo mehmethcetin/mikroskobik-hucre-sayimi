@@ -1,0 +1,4 @@
+group,config_id,pipeline,MAE,RMSE,Bias,Exact_count_accuracy,mean_time_seconds
+development,Pipeline A,Pipeline A,15.1,16.046806535881213,15.1,0.0,0.010783069499666453
+development,Pipeline B,Pipeline B,23.5,24.492856101320644,23.5,0.0,0.029496544600078778
+development,Pipeline C,Pipeline C,2.7,3.420526275297414,1.3,0.1,0.010282471000027726

@@ -1,0 +1,32 @@
+{
+  "name": "Pipeline C",
+  "intensity": "clahe",
+  "filter": "gaussian3",
+  "segmentation": "otsu",
+  "fixed_threshold": 120,
+  "adaptive_block_size": 51,
+  "adaptive_C": 3,
+  "morphology": [
+    {
+      "op": "opening",
+      "size": 5
+    },
+    {
+      "op": "closing",
+      "size": 5
+    }
+  ],
+  "watershed": false,
+  "min_area": 20,
+  "max_area": 0,
+  "peak_min_distance": 8,
+  "peak_threshold_abs": 3.0,
+  "selection_rule": "Minimum validation MAE; ties resolved by RMSE, mean processing time and pipeline simplicity.",
+  "validation_metrics": {
+    "MAE": 2.6,
+    "RMSE": 2.792848008753788,
+    "Bias": -1.4,
+    "Exact_count_accuracy": 0.0,
+    "mean_time_seconds": 0.011008002400376426
+  }
+}

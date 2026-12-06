@@ -1,0 +1,41 @@
+{
+  "dataset": "Fluo-N2DH-GOWT1",
+  "sequences": {
+    "01": {
+      "frame_count": 92,
+      "annotated_frame_count": 92,
+      "first_image": "t000.tif",
+      "last_image": "t091.tif",
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "uint8",
+      "min": 0,
+      "max": 221,
+      "mean": 3.6663026809692383,
+      "std": 12.167753840561684,
+      "p01": 0.0,
+      "p50": 0.0,
+      "p99": 68.0
+    },
+    "02": {
+      "frame_count": 92,
+      "annotated_frame_count": null,
+      "first_image": "t000.tif",
+      "last_image": "t091.tif",
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "uint8",
+      "min": 0,
+      "max": 155,
+      "mean": 2.2963638305664062,
+      "std": 5.967700484592376,
+      "p01": 0.0,
+      "p50": 0.0,
+      "p99": 34.0
+    }
+  }
+}

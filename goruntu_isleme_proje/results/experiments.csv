@@ -1,0 +1,17 @@
+group,config_id,config_name,MAE,RMSE,Bias,Exact_count_accuracy,mean_time_seconds,name,intensity,filter,segmentation,morphology,watershed
+development,E01,Orijinal + Otsu,12.0,18.88385553852814,7.0,0.2,0.011748658899978181,Orijinal + Otsu,none,none,otsu,[],False
+development,E02,Contrast stretching + Otsu,29.8,31.23779761762983,29.8,0.0,0.01907820050000737,Contrast stretching + Otsu,contrast,none,otsu,[],False
+development,E03,Histogram equalization + Otsu,2040.2,2047.2283702606312,2040.2,0.0,0.01369865109991224,Histogram equalization + Otsu,equalize,none,otsu,[],False
+development,E04,CLAHE + Otsu,29.7,30.16786369632427,29.7,0.0,0.010183419399982085,CLAHE + Otsu,clahe,none,otsu,[],False
+development,E05,Gaussian 3x3 + Otsu,8.7,10.054849576199537,1.5,0.0,0.007576302100005705,Gaussian 3x3 + Otsu,none,gaussian3,otsu,[],False
+development,E06,Gaussian 5x5 + Otsu,7.6,8.306623862918075,-1.6,0.0,0.007691548999991938,Gaussian 5x5 + Otsu,none,gaussian5,otsu,[],False
+development,E07,Median 3x3 + Otsu,7.2,10.305338422390601,7.2,0.1,0.008394127400151774,Median 3x3 + Otsu,none,median3,otsu,[],False
+development,E08,Keskinleştirme + Otsu,12.2,13.251415018781957,12.2,0.0,0.009379305699985708,Keskinleştirme + Otsu,none,sharpen,otsu,[],False
+development,E09,Sabit eşikleme (120),10.6,11.454256850621082,-7.2,0.0,0.006774867300191545,Sabit eşikleme (120),none,none,fixed,[],False
+development,E10,Adaptif eşikleme,37.8,43.648596770113926,37.8,0.0,0.018160380300014368,Adaptif eşikleme,none,none,adaptive,[],False
+development,E11,CLAHE + Gaussian + Opening 3,15.1,16.046806535881213,15.1,0.0,0.009708442600003763,CLAHE + Gaussian + Opening 3,clahe,gaussian3,otsu,"[{""op"": ""opening"", ""size"": 3}]",False
+development,E12,Closing 3 -> Opening 3,9.3,10.597169433391164,8.1,0.0,0.012460620000001654,Closing 3 -> Opening 3,clahe,gaussian3,otsu,"[{""op"": ""closing"", ""size"": 3}, {""op"": ""opening"", ""size"": 3}]",False
+development,E13,Erosion 3 -> Dilation 3,15.1,16.046806535881213,15.1,0.0,0.010782166199987842,Erosion 3 -> Dilation 3,clahe,gaussian3,otsu,"[{""op"": ""erosion"", ""size"": 3}, {""op"": ""dilation"", ""size"": 3}]",False
+development,E14,Dilation 3 -> Erosion 3,9.5,10.821275340735028,7.3,0.0,0.011552175899851136,Dilation 3 -> Erosion 3,clahe,gaussian3,otsu,"[{""op"": ""dilation"", ""size"": 3}, {""op"": ""erosion"", ""size"": 3}]",False
+development,E15,Opening 5 -> Closing 5,2.7,3.420526275297414,1.3,0.1,0.010637123700144002,Opening 5 -> Closing 5,clahe,gaussian3,otsu,"[{""op"": ""opening"", ""size"": 5}, {""op"": ""closing"", ""size"": 5}]",False
+development,E16,CLAHE + watershed,15.1,15.896540504147435,15.1,0.0,0.127215219899972,CLAHE + watershed,clahe,gaussian3,otsu,"[{""op"": ""opening"", ""size"": 3}, {""op"": ""closing"", ""size"": 5}]",True

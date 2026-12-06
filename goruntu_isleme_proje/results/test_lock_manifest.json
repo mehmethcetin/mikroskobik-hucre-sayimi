@@ -1,0 +1,7 @@
+{
+  "locked_at_utc": "2026-11-29T11:15:07.319392+00:00",
+  "final_pipeline_sha256": "9ac057fbf9007c5e622092774be65fd285bee383028c4af00433d83f6b4400d2",
+  "test_predictions_sha256": "218a33ef14b9597f819bb25b340ac833b76d6706a5837832b814e46a97643467",
+  "test_reference_annotations_read": false,
+  "note": "Bu kayıt, test referans sayıları okunmadan üretilmiştir."
+}

@@ -1,0 +1,30 @@
+{
+  "student_last5": "12023",
+  "seed": 14049,
+  "development_count": 10,
+  "validation_count": 5,
+  "test_blocks": [
+    [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    [
+      78,
+      79,
+      80,
+      81,
+      82
+    ]
+  ],
+  "selection_rule": "Development/validation sets separated by at least five frame indices; test blocks contain five consecutive frames and are separated by at least five unused frames."
+}
